@@ -1124,13 +1124,13 @@ function AllGiftsOpenedPhase({ onRestart }) {
         }}>
           "Every gift here was made with one thought — 
           that you deserve all the happiness in the world. 
-          Happy Birthday, Shagun. 🌸"
+          Happy Birthday, Sweetheart! 💕"
         </p>
         <p style={{
           fontFamily: "'Comic Sans MS', cursive",
           color: '#ffd700', fontSize: '0.9rem',
           marginTop: '0.8rem', marginBottom: 0,
-        }}>— Pritish 💫</p>
+        }}>— Team Wishberry 💫</p>
       </motion.div>
 
       <motion.button
@@ -1271,8 +1271,8 @@ export default function App() {
               <motion.img src={bunnyDp} alt="bunny" style={{width:'80px',height:'80px',borderRadius:'50%',objectFit:'cover',border:'3px solid #FFB7C5',boxShadow:'0 4px 20px rgba(233,30,140,.3)',marginBottom:'8px'}} animate={{y:[0,-8,0]}} transition={{repeat:Infinity,duration:1.8,delay:.5}}/>
               <motion.div animate={{y:[0,-10,0]}} transition={{repeat:Infinity,duration:1.9,delay:.3}}><Dudu size={80}/></motion.div>
             </div>
-            <h1 className="title-gradient">Happy Birthday, Shagun! ✨</h1>
-            <p className="subtitle">12 May 2004 · A day the world got a little brighter 🌸</p>
+            <h1 className="title-gradient">Happy Birthday, Sweetheart! 💕</h1>
+            <p className="subtitle">16 June 2006 · A day the world got a little brighter 🌸</p>
             <BirthdayCountdown/>
             <button className="btn-primary" onClick={()=>setPhase('memory')}>Open the Gift 🎀</button>
           </motion.div>
@@ -1288,7 +1288,7 @@ export default function App() {
             <div className="then-now-row">
               <PolaroidCard photo={childhoodPhoto} alt="Young Shagun" tag="Then 🌱" tagClass="then-tag" caption="Little princess twirling in her red dress! 👑" backMsg="A tiny queen with a crown, twirling like the whole world was her stage. This princess energy never left! 👑🌸" rotate={-4} delay={.2} onViewFull={()=>setViewPhoto({src:childhoodPhoto,alt:'Young Shagun'})}/>
               <motion.div className="arrow-between" initial={{opacity:0,scale:0}} animate={{opacity:1,scale:1}} transition={{delay:.5}}>→</motion.div>
-              <PolaroidCard photo={nowPhoto} alt="Shagun now" tag="Now ✨" tagClass="now-tag" caption="Ghibli Girl with Wind in Her Hair 🍃" backMsg="Still that same magic, just in a more beautiful form. Truly extraordinary. 🌟✨" rotate={4} delay={.4} onViewFull={()=>setViewPhoto({src:nowPhoto,alt:'Shagun now'})}/>
+              <PolaroidCard photo={nowPhoto} alt="Shagun now" tag="Now ✨" tagClass="now-tag" caption="Same innocent smile, just a little more magic. 🦋" backMsg="Still that same magic, just in a more beautiful form. Truly extraordinary. 🌟✨" rotate={4} delay={.4} onViewFull={()=>setViewPhoto({src:nowPhoto,alt:'Shagun now'})}/>
             </div>
             <motion.button className="btn-primary" onClick={()=>setPhase('celebration')} initial={{opacity:0}} animate={{opacity:1}} transition={{delay:.9}}>Now let's celebrate! 🎂</motion.button>
           </motion.div>

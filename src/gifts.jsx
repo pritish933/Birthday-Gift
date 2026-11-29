@@ -314,7 +314,7 @@ export function NewspaperPhase({ onBack }) {
 
         {/* Footer */}
         <div className="np-footer-bar">
-          🎂 "Happy Birthday Shagun — From Team Wishberry, with friendship & a lot of fondness" 🎂
+          🎂 "Happy Birthday, Sweetheart! 💕 — From Team Wishberry, with friendship & a lot of fondness" 🎂
         </div>
 
         <div style={{ textAlign: 'center', marginTop: '1.2rem', paddingBottom: '1rem' }}>

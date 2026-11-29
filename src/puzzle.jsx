@@ -191,7 +191,7 @@ export function PuzzlePhase({ onBack, onStart }) {
                 <img src={nowPhoto} alt="Shagun" style={{width:BOARD_SIZE,height:BOARD_SIZE,objectFit:'cover',borderRadius:'12px',
                   border:'3px solid #a855f7',boxShadow:'0 0 30px rgba(168,85,247,0.5)'}} />
                 <p style={{color:'#e0b0ff',margin:'0.6rem 0 0',fontSize:'0.8rem',fontStyle:'italic'}}>
-                  ✨ Happy Birthday, Shagun! ✨
+                  ✨ Happy Birthday, Sweetheart! 💕 ✨
                 </p>
               </div>
               <div style={{display:'flex',gap:'0.8rem',flexWrap:'wrap',justifyContent:'center'}}>
