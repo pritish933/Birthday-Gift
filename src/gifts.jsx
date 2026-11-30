@@ -244,7 +244,7 @@ export function NewspaperPhase({ onBack }) {
         {/* Main headline */}
         <div className="np-headline-block">
           <h2 className="np-headline">
-            SHAGUN TURNS 20: WORLD CELEBRATES,<br />SCIENTISTS BAFFLED BY HER ENERGY
+            BIRTHDAY STAR TURNS 20: WORLD CELEBRATES,<br />SCIENTISTS BAFFLED BY HER ENERGY
           </h2>
           <p className="np-subhead">
             "She somehow manages to be both chaotic and the most organised person in the room," say sources close to her
@@ -256,7 +256,7 @@ export function NewspaperPhase({ onBack }) {
           <div>
             <h3 className="np-col-head">Breaking News</h3>
             <p className="np-body-text">
-              In what experts are calling "completely expected but still remarkable," Shagun has once again managed
+              In what experts are calling "completely expected but still remarkable," our Birthday Star has once again managed
               to make everyone around her smile without even trying. Witnesses report spontaneous happiness outbreaks
               in her vicinity dating back to 2006.
             </p>
@@ -270,8 +270,8 @@ export function NewspaperPhase({ onBack }) {
             </p>
           </div>
           <div style={{ display: 'flex', flexDirection: 'column', gap: '0.6rem' }}>
-            <img src={nowPhoto} alt="Shagun" className="np-photo" />
-            <p className="np-caption">Shagun, pictured here being absolutely iconic. (File photo)</p>
+            <img src={nowPhoto} alt="Birthday Star" className="np-photo" />
+            <p className="np-caption">Our Birthday Star, pictured here being absolutely iconic. (File photo)</p>
             <div className="np-breakout">
               <div style={{ fontWeight: 900, fontSize: '1.05rem', marginBottom: '0.3rem' }}>📊 Fast Facts</div>
               <ul className="np-facts">
@@ -380,7 +380,7 @@ export function HoroscopePhase({ onBack }) {
         <motion.div initial={{ opacity: 0, y: -20 }} animate={{ opacity: 1, y: 0 }} style={{ textAlign: 'center' }}>
           <div style={{ fontSize: '3.5rem', lineHeight: 1 }}>♊</div>
           <h1 style={{ color: '#e9d5ff', fontFamily: 'Playfair Display,serif', fontSize: 'clamp(1.4rem,4vw,2rem)', margin: '0.5rem 0', textShadow: '0 0 20px rgba(192,132,252,0.5)' }}>
-            Shagun's Birthday Horoscope
+            Your Birthday Horoscope
           </h1>
           <p style={{ color: '#a78bca', fontSize: '0.85rem', fontStyle: 'italic', margin: 0 }}>
             Gemini ♊ · Jun 16 · 2026 · Tap each card to reveal ✨
@@ -627,7 +627,7 @@ export function ScratchCardPhase({ onBack }) {
             fontFamily: "'Comic Sans MS', cursive",
             fontSize: '0.75rem', color: '#e91e8c', margin: 0,
           }}>
-            — Shagun Maharani 👑✨
+            — Birthday Maharani 👑✨
           </p>
         </div>
 

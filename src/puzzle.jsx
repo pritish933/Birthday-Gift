@@ -188,7 +188,7 @@ export function PuzzlePhase({ onBack, onStart }) {
                 padding:'1.2rem 1.5rem',border:'1px solid rgba(200,100,255,0.4)',textAlign:'center'}}>
                 <h3 style={{color:'#ffd700',fontFamily:"'Comic Sans MS',cursive",margin:'0 0 0.4rem',fontSize:'1.3rem'}}>Puzzle Solved! 🌟</h3>
                 <p style={{color:'#e0c0ff',margin:'0 0 0.8rem',fontSize:'0.85rem'}}>In just <strong style={{color:'#f0d0ff'}}>{moves} moves</strong>! You're brilliant 💫</p>
-                <img src={nowPhoto} alt="Shagun" style={{width:BOARD_SIZE,height:BOARD_SIZE,objectFit:'cover',borderRadius:'12px',
+                <img src={nowPhoto} alt="Birthday Star" style={{width:BOARD_SIZE,height:BOARD_SIZE,objectFit:'cover',borderRadius:'12px',
                   border:'3px solid #a855f7',boxShadow:'0 0 30px rgba(168,85,247,0.5)'}} />
                 <p style={{color:'#e0b0ff',margin:'0.6rem 0 0',fontSize:'0.8rem',fontStyle:'italic'}}>
                   ✨ Happy Birthday, Sweetheart! 💕 ✨

@@ -183,7 +183,7 @@ export function MiniGamePhase({ onBack }) {
                 <motion.div animate={{rotate:[0,15,-15,0],scale:[1,1.3,1]}} transition={{repeat:Infinity,duration:1.5}} style={{fontSize:'3rem'}}>🎉</motion.div>
                 <h2 style={{color:'#ffd700',fontFamily:"'Comic Sans MS',cursive",fontSize:'1.6rem',margin:'0.5rem 0'}}>You Won! 🌟</h2>
                 <p style={{color:'#ffe0b0',fontSize:'1rem',margin:'0 0 0.3rem'}}>Score: <strong>{score}</strong> hearts caught!</p>
-                <p style={{color:'#ffb0d0',fontSize:'0.9rem',fontStyle:'italic',margin:'0 0 1.2rem'}}>Just like Shagun catches everyone's hearts in real life 💖</p>
+                <p style={{color:'#ffb0d0',fontSize:'0.9rem',fontStyle:'italic',margin:'0 0 1.2rem'}}>Just like you catch everyone's hearts in real life 💖</p>
                 <div style={{display:'flex',gap:'0.8rem',justifyContent:'center',flexWrap:'wrap'}}>
                   <motion.button onClick={startGame} whileHover={{scale:1.07}} whileTap={{scale:0.95}}
                     style={{background:'linear-gradient(135deg,#e91e8c,#ff6b9d)',color:'#fff',border:'none',borderRadius:'50px',padding:'0.6rem 1.5rem',fontSize:'0.95rem',fontWeight:900,fontFamily:"'Comic Sans MS',cursive",cursor:'pointer'}}>
